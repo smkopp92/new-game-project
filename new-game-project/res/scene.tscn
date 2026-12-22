@@ -1,0 +1,6 @@
+[gd_scene load_steps=5 format="3"]
+extension_package="Godot Engine 4.x.tscn"
+
+[node name="Player" type="Node2D" group="player" position="0,100" scale="1,1,1"]
+	[instance name="Sprite2D" type="Sprite2D" position="-60,-80" scale="1.5"]
+		texture = "res://icon.svg"

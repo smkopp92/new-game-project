@@ -27,7 +27,15 @@ This is NOT just about making a game - it's about **understanding how games are 
 | **Rendering** | Canvas-based (ideal for 2D games) |
 | **Graphics API** | D3D12 (Windows) |
 
-## Next Steps (Current: Milestone 1)
+## Features Implemented
+
+- [x] **Milestone 1:** Player can move left/right with keyboard ⭐ COMPLETE
+- [ ] **Milestone 2:** Player jumping and gravity
+- [ ] **Milestone 3:** Platform collision detection
+- [ ] **Milestone 4:** Camera follows player horizontally
+- [ ] **Milestone 5:** Collectibles pickup system
+
+---
 
 ### What We're About to Build
 
