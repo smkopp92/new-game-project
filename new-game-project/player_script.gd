@@ -4,9 +4,13 @@ extends Node2D
 # Set the speed at which player moves
 var move_speed: float = 150.0
 
-# Called when the node enters the scene tree for the first time.
+# Add CollisionShape2D for physics support
 func _ready():
-	pass # This function is not needed in this simple script
+	# Create and add a CollisionShape2D with Rectangle shape for physics
+	var collision = CollisionShape2D.new()
+	collision.shape = RectangleShape2D.new()
+	collision.shape.size = Vector2(40, 40)
+	add_child(collision)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 # We use _process() because we want smooth movement relative to delta time
